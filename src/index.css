@@ -27,3 +27,7 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Pixel cursors: arrow everywhere, pointing hand on anything clickable. */
+html { cursor: url("/cursors/arrow.svg") 1 1, auto; }
+a, button, summary, [role="button"], a *, button * { cursor: url("/cursors/hand.svg") 8 1, pointer; }
