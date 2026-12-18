@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/Reveal'
+import { SkillIcon } from '@/components/SkillIcon'
 import { Pill } from '@/components/ui'
 import { skills } from '@/data'
 import { cn } from '@/lib/utils'
@@ -14,10 +15,10 @@ export function Skills() {
         {skills.map((group, i) => (
           <Reveal key={group.title} delay={i * 0.08} className={offsets[i]}>
             <h3 className="mb-4 text-2xl tracking-tight">{group.title}</h3>
-            <ul className={cn('space-y-3 rounded-3xl p-7 text-sm', group.tone)}>
+            <ul className={cn('space-y-3.5 rounded-3xl p-7 text-sm', group.tone)}>
               {group.items.map((item) => (
                 <li key={item} className="flex items-center gap-3">
-                  <span aria-hidden className="size-1.5 shrink-0 rounded-full bg-current" />
+                  <SkillIcon name={item} />
                   {item}
                 </li>
               ))}
