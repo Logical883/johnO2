@@ -19,7 +19,7 @@ export function Headline({ text, className }: { text: string; className?: string
 export function BouncyWord({ text, className, delay = 0 }: { text: string; className?: string; delay?: number }) {
   const reduce = useReducedMotion()
   return (
-    <span className={cn('block w-fit cursor-default select-none', className)}>
+    <span className={cn('block w-fit select-none', className)}>
       <span className="sr-only">{text}</span>
       <span aria-hidden className="flex">
         {Array.from(text).map((char, i) => (
