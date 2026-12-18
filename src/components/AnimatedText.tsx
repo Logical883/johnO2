@@ -16,7 +16,7 @@ export function Headline({ text, className }: { text: string; className?: string
 }
 
 /** Letters drop in, then hop when hovered or tapped. */
-export function BouncyWord({ text, className }: { text: string; className?: string }) {
+export function BouncyWord({ text, className, delay = 0 }: { text: string; className?: string; delay?: number }) {
   const reduce = useReducedMotion()
   return (
     <span className={cn('block w-fit cursor-default select-none', className)}>
@@ -27,7 +27,7 @@ export function BouncyWord({ text, className }: { text: string; className?: stri
             key={i}
             className="inline-block"
             initial={reduce ? false : { y: '40%', opacity: 0 }}
-            animate={{ y: 0, opacity: 1, transition: { delay: i * 0.07, type: 'spring', stiffness: 180, damping: 18 } }}
+            animate={{ y: 0, opacity: 1, transition: { delay: delay + i * 0.07, type: 'spring', stiffness: 180, damping: 18 } }}
             whileHover={reduce ? undefined : { y: '-9%', color: '#7c877d', transition: { type: 'spring', stiffness: 400, damping: 12 } }}
             whileTap={reduce ? undefined : { y: '-9%', color: '#7c877d' }}
           >
