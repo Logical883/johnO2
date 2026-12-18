@@ -1,4 +1,5 @@
 import { BouncyWord } from '@/components/AnimatedText'
+import { HeroArt } from '@/components/HeroArt'
 import { Button } from '@/components/ui'
 import { builds, projects } from '@/data'
 
@@ -10,14 +11,14 @@ const stats = [
 export function Hero() {
   return (
     <section id="top" className="mx-auto max-w-[1320px] px-5 sm:px-8">
-      <div className="relative grid border-b border-line lg:min-h-[min(calc(100svh-5rem),780px)] lg:grid-cols-12">
+      <div className="relative grid border-b border-line lg:min-h-[min(calc(100svh-5rem),820px)] lg:grid-cols-12">
         <div aria-hidden className="absolute top-10 bottom-10 left-0 hidden flex-col items-center gap-5 text-xs text-muted xl:flex">
           <span className="rotate-180 [writing-mode:vertical-rl]">Software Engineer</span>
           <span className="w-px flex-1 bg-line" />
           <span className="rotate-180 [writing-mode:vertical-rl]">2026</span>
         </div>
 
-        <div className="relative z-10 flex flex-col justify-between gap-10 pt-6 pb-10 lg:col-span-6 lg:py-12 xl:pl-20">
+        <div className="relative z-10 flex flex-col justify-between gap-10 pt-6 pb-10 lg:col-span-5 lg:py-12 xl:pl-20">
           <dl className="flex gap-10">
             {stats.map((s) => (
               <div key={s.label} className="flex flex-col-reverse">
@@ -28,12 +29,14 @@ export function Hero() {
           </dl>
 
           <div>
-            <h1>
-              <BouncyWord text="Hello" className="text-[clamp(6rem,19vw,13.5rem)] leading-[0.85] font-normal tracking-[-0.06em]" />
-              <span className="mt-6 block text-xl sm:text-2xl">— I&rsquo;m John Appiah, a software engineer in Ghana.</span>
+            <h1 className="font-serif text-[clamp(4.75rem,11vw,9rem)] leading-[0.86] tracking-tight">
+              <BouncyWord text="Hello," />
+              <BouncyWord text="I’m" delay={0.3} className="italic" />
+              <BouncyWord text="John." delay={0.5} />
             </h1>
-            <p className="mt-4 max-w-md leading-relaxed text-muted">
-              I build useful web applications and AI-enabled products on a strong engineering foundation.
+            <span aria-hidden className="mt-7 block h-px w-12 bg-ink" />
+            <p className="mt-6 max-w-sm text-lg leading-relaxed text-muted">
+              Software engineer in Ghana, building useful web applications and AI-enabled products.
             </p>
           </div>
 
@@ -43,15 +46,8 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative flex items-end justify-center lg:col-span-6">
-          <img
-            src="images/john.webp"
-            alt="Portrait of John Appiah in a black suit and blue tie"
-            width={1169}
-            height={1280}
-            fetchPriority="high"
-            className="portrait block h-auto w-full max-w-[560px] lg:absolute lg:bottom-0 lg:max-h-full lg:w-auto lg:max-w-full"
-          />
+        <div className="relative -mx-5 aspect-[4/5] sm:-mx-8 sm:aspect-square lg:col-span-7 lg:mx-0 lg:aspect-auto">
+          <HeroArt />
         </div>
       </div>
     </section>

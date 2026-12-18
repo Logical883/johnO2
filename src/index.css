@@ -2,6 +2,7 @@
 
 @theme {
   --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
   --color-paper: #f3f4f1;
   --color-ink: #141513;
   --color-muted: #5b615a;
@@ -25,10 +26,4 @@
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-}
-
-.portrait {
-  mix-blend-mode: multiply;
-  /* lifts the studio backdrop to pure white so multiply removes it completely */
-  filter: brightness(1.035);
 }
