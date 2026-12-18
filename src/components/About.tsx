@@ -1,3 +1,4 @@
+import { ScrollStatement } from '@/components/AnimatedText'
 import { ArrowDownRight } from 'lucide-react'
 import { Reveal } from '@/components/Reveal'
 import { Pill } from '@/components/ui'
@@ -7,10 +8,13 @@ export function About() {
     <section id="about" className="mx-auto max-w-[1100px] px-5 py-24 text-center sm:px-8 lg:py-36">
       <Reveal>
         <Pill>About me</Pill>
-        <h2 className="mt-8 text-3xl leading-[1.15] tracking-tight text-balance sm:text-5xl lg:text-6xl">
-          Engineering thinking, focused on software. I turn real needs into clear, practical applications.{' '}
-          <span className="text-[#7c877d]">Building software means removing friction, not adding to it.</span>
-        </h2>
+        <ScrollStatement
+          className="mt-8 text-3xl leading-[1.15] tracking-tight text-balance sm:text-5xl lg:text-6xl"
+          parts={[
+            { text: 'Engineering thinking, focused on software. I turn real needs into clear, practical applications.' },
+            { text: 'Building software means removing friction, not adding to it.', className: 'text-[#7c877d]' },
+          ]}
+        />
       </Reveal>
       <Reveal delay={0.1} className="mx-auto mt-14 grid max-w-3xl gap-6 text-left leading-relaxed text-muted md:grid-cols-2">
         <p>

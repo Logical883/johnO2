@@ -1,3 +1,4 @@
+import { RollText } from '@/components/AnimatedText'
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Magnetic } from '@/components/motion/magnetic'
@@ -38,7 +39,7 @@ export function Button({
           className,
         )}
       >
-        {children}
+        {typeof children === 'string' ? <RollText>{children}</RollText> : children}
         <span className={cn('grid size-9 place-items-center rounded-full', variants[variant].icon)}>
           <Icon className="size-4 transition-transform group-hover:rotate-45" aria-hidden />
         </span>

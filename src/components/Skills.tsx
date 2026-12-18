@@ -1,3 +1,4 @@
+import { Headline } from '@/components/AnimatedText'
 import { Reveal } from '@/components/Reveal'
 import { SkillIcon } from '@/components/SkillIcon'
 import { Pill } from '@/components/ui'
@@ -10,7 +11,9 @@ export function Skills() {
   return (
     <section id="skills" className="mx-auto max-w-[1320px] px-5 py-24 sm:px-8 lg:py-32">
       <Pill>Capabilities</Pill>
-      <h2 className="mt-6 max-w-2xl text-4xl leading-tight tracking-tight sm:text-6xl">Skills and stack</h2>
+      <h2 className="mt-6 max-w-2xl text-4xl leading-tight tracking-tight sm:text-6xl">
+        <Headline text="Skills and stack" />
+      </h2>
       <div className="mt-12 grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {skills.map((group, i) => (
           <Reveal key={group.title} delay={i * 0.08} className={offsets[i]}>

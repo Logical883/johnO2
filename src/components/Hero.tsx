@@ -1,4 +1,4 @@
-import { TextReveal } from '@/components/motion/text-reveal'
+import { BouncyWord } from '@/components/AnimatedText'
 import { Button } from '@/components/ui'
 import { builds, projects } from '@/data'
 
@@ -29,7 +29,7 @@ export function Hero() {
 
           <div>
             <h1>
-              <TextReveal as="span" split="char" stagger={0.05} text="Hello" className="text-[clamp(6rem,19vw,13.5rem)] leading-[0.85] font-normal tracking-[-0.06em]" />
+              <BouncyWord text="Hello" className="text-[clamp(6rem,19vw,13.5rem)] leading-[0.85] font-normal tracking-[-0.06em]" />
               <span className="mt-6 block text-xl sm:text-2xl">— I&rsquo;m John Appiah, a software engineer in Ghana.</span>
             </h1>
             <p className="mt-4 max-w-md leading-relaxed text-muted">
