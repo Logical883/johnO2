@@ -1,3 +1,4 @@
+import { Headline } from '@/components/AnimatedText'
 import { ArrowDownLeft, Check } from 'lucide-react'
 import { TiltCard } from '@/components/motion/tilt-card'
 import { Reveal } from '@/components/Reveal'
@@ -16,7 +17,7 @@ export function Work() {
           </div>
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <h2 className="flex items-end gap-4 text-5xl leading-none tracking-tight sm:text-7xl">
-              Selected work
+              <span><Headline text="Selected work" /></span>
               <span aria-hidden className="hidden size-11 shrink-0 place-items-center rounded-full border border-paper/40 sm:grid">
                 <ArrowDownLeft className="size-5" />
               </span>

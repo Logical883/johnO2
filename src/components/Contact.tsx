@@ -1,3 +1,4 @@
+import { Headline } from '@/components/AnimatedText'
 import { Check, Copy } from 'lucide-react'
 import { useState } from 'react'
 import { Button, Pill } from '@/components/ui'
@@ -27,7 +28,7 @@ export function Contact() {
       <div className="mx-auto max-w-[1320px] px-5 pt-20 pb-8 sm:px-8 lg:pt-28">
         <Pill>Contact</Pill>
         <h2 className="mt-8 max-w-4xl text-5xl leading-[0.98] tracking-[-0.04em] sm:text-7xl lg:text-8xl">
-          Let&rsquo;s build something useful.
+          <Headline text="Let’s build something useful." />
         </h2>
         <p className="mt-6 max-w-md leading-relaxed text-paper/65">
           Available for software engineering roles, projects and collaborations.

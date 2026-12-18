@@ -1,3 +1,4 @@
+import { RollText } from '@/components/AnimatedText'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useState } from 'react'
@@ -30,14 +31,14 @@ export function Header() {
           </a>
           <nav aria-label="Main" className="hidden gap-8 md:flex">
             {nav.map((item) => (
-              <a key={item.href} href={item.href} className="text-sm text-muted transition-colors hover:text-ink">
-                {item.label}
+              <a key={item.href} href={item.href} className="group text-sm text-muted transition-colors hover:text-ink">
+                <RollText>{item.label}</RollText>
               </a>
             ))}
           </nav>
         </div>
-        <a href="#contact" className="hidden items-center gap-1 border-b border-ink pb-0.5 text-sm font-medium md:inline-flex">
-          Get in touch <ArrowUpRight className="size-4" aria-hidden />
+        <a href="#contact" className="group hidden items-center gap-1 border-b border-ink pb-0.5 text-sm font-medium md:inline-flex">
+          <RollText>Get in touch</RollText> <ArrowUpRight className="size-4" aria-hidden />
         </a>
         <button
           type="button"
