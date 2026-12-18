@@ -68,7 +68,7 @@ export const builds = [
 export const skills = [
   {
     title: 'Software',
-    items: ['TypeScript', 'JavaScript', 'React', 'Next.js', 'HTML and CSS', 'Git and GitHub'],
+    items: ['TypeScript', 'JavaScript', 'React', 'Next.js', 'HTML', 'CSS', 'Git', 'GitHub'],
     tone: 'bg-mist',
   },
   {
@@ -83,7 +83,7 @@ export const skills = [
   },
   {
     title: 'Systems',
-    items: ['C and C++', 'VHDL', 'Networking', 'Embedded systems', 'KiCad', 'Digital systems'],
+    items: ['C', 'C++', 'VHDL', 'Networking', 'Embedded systems', 'KiCad', 'Digital systems'],
     tone: 'bg-white',
   },
 ]
